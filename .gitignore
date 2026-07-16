@@ -1,0 +1,16 @@
+# 1. Ignore Python Virtual Environment (It's huge and unique to each PC)
+venv/
+__pycache__/
+*.pyc
+
+# 2. Ignore Confidential Contracts (Never upload real legal docs to GitHub!)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# 3. Ignore the ChromaDB Vector Database (This regenerates automatically when running the app)
+chroma_store/
+
+# 4. Ignore Secret Keys and local environment settings
+.env

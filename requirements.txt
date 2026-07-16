@@ -1,0 +1,12 @@
+pymupdf
+python-docx
+pytesseract
+opencv-python
+Pillow
+ollama
+sentence-transformers
+chromadb
+fastapi
+uvicorn
+ragas
+python-dotenv
