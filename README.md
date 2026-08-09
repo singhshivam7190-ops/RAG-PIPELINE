@@ -97,3 +97,50 @@ From the dashboard, you can test the **`/query`** endpoint by passing a JSON pay
 ```
 
 **Built by:** Shivam Singh | AdStitch Private Limited
+
+---
+
+## 📊 Streamlit Dashboard
+
+A visual, presentation-ready dashboard is available for the API.
+
+### Dashboard Setup
+
+Install the dashboard-specific dependencies (separate from the main pipeline):
+
+```cmd
+pip install -r requirements-dashboard.txt
+```
+
+### Running the Dashboard
+
+You need **two terminals** open in the project directory:
+
+**Terminal 1 — Start the API backend:**
+```cmd
+uvicorn module4_query.api:app --port 8000
+```
+
+**Terminal 2 — Start the dashboard:**
+```cmd
+streamlit run dashboard.py
+```
+
+The dashboard opens automatically at **[http://localhost:8501](http://localhost:8501)**.
+
+### Optional — Custom API URL
+
+If your backend runs on a different host or port, set the env var before launching:
+
+```cmd
+set API_BASE_URL=http://192.168.1.10:8000
+streamlit run dashboard.py
+```
+
+### Dashboard Tabs
+
+| Tab | What it does |
+|-----|-------------|
+| **📊 Overview** | Live health check, document count, verdict reference cards |
+| **🔍 Query Tester** | Single-action licensing check with verdict badge, AI reasoning, and citation expanders |
+| **🗂️ Bulk Audit** | Multi-action audit with Plotly bar chart and Cleared / Restricted / Gaps details |
